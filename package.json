@@ -1,0 +1,20 @@
+{
+    "name": "hnsai",
+    "version": "2026.3.13",
+    "description": "Multi-channel AI gateway with extensible messaging integrations",
+    "keywords": [],
+    "homepage": "https://github.com/hnsvn/hnsai#readme",
+    "bugs": {
+        "url": "https://github.com/hnsvn/hnsai/issues"
+    },
+    "license": "MIT",
+    "author": "Huynq",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/hnsvn/hnsai.git"
+    },
+    "main": "index.js",
+    "engines": {
+        "node": ">=22.16.0"
+    }
+}
